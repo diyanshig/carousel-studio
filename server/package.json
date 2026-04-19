@@ -4,8 +4,8 @@
   "type": "module",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
+  "dev": "node server.js"
+},
   "keywords": [],
   "author": "",
   "license": "ISC",
